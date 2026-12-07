@@ -1,6 +1,6 @@
 # ZagrosTune
 
-A music player for Android and Windows that plays YouTube-backed and local music from one library. No account, no sign-in, no server.
+A music player for Android and Windows that plays online music without ads, plus your own local music, in one library. No account, no sign-in, no server.
 
 This repository only hosts the **downloads**. Get the latest version from the [Releases page](../../releases/latest).
 
